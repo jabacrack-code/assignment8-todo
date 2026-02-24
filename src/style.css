@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Helvetica Neue", Helvetica, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "微软雅黑", Arial, sans-serif;
+  background-color: #ffffff;
+}
+
+#app {
+  text-align: center;
+}
+
+#app {
+  width: 100%;
+  margin: 0;
+  padding: 0 4% 40px 4%;
+  box-sizing: border-box;
+}
+
+.el-card__body {
+  width: 100%;
+  padding: 20px !important;
+}
+
+.el-input__wrapper {
+  box-shadow: 0 0 0 1px #dcdfe6 inset !important;
+}
+
+.el-input__inner {
+  height: 40px;
+}
