@@ -84,6 +84,36 @@ export default {
     },
     created() {
         this.getIssues();
+        const savedTodos = localStorage.getItem('todos');
+        if (savedTodos) {
+            this.todos = JSON.parse(savedTodos);
+        }
+        const savedIssues = localStorage.getItem('issues');
+        if (savedIssues) {
+            this.issues = JSON.parse(savedIssues);
+        } else {
+            // Seed with mock issues from the assignment images
+            this.issues = [
+                { id: 1, number: 1, title: 'APIの作成' },
+                { id: 2, number: 2, title: 'todo入力画面を作成する' },
+                { id: 3, number: 3, title: 'Routingを設定する' }
+            ];
+            localStorage.setItem('issues', JSON.stringify(this.issues));
+        }
+    },
+    watch: {
+        todos: {
+            handler(newTodos) {
+                localStorage.setItem('todos', JSON.stringify(newTodos));
+            },
+            deep: true
+        },
+        issues: {
+            handler(newIssues) {
+                localStorage.setItem('issues', JSON.stringify(newIssues));
+            },
+            deep: true
+        }
     }
 }
 </script>

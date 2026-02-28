@@ -18,7 +18,10 @@ import { Check } from '@element-plus/icons-vue'
 
 export default {
     name: 'TodoItem',
-    props: ['todo', 'index'],
+    props: {
+      todo: String,
+      index: Number
+    },
     data() {
       return {
         Check

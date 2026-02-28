@@ -4,7 +4,7 @@
       <router-link to="/">Home</router-link> |
       <router-link to="/todo-list">TodoList</router-link> |
       <router-link to="/issue-list">IssueList</router-link> |
-      <router-link to="/todos-issues" class="active-link">Todos-Issues</router-link>
+      <router-link to="/todos-issues">Todos-Issues</router-link>
     </nav>
     <router-view/>
   </div>
@@ -28,8 +28,7 @@
   text-decoration: none;
 }
 
-.global-nav a.router-link-exact-active, 
-.global-nav a.active-link {
+.global-nav a.router-link-exact-active {
   color: #42b983;
 }
 </style>
